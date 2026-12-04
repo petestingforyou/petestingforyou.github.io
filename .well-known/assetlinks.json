@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "EstrellaMonkey.app",
+        "sha256_cert_fingerprints": ["E1:3F:AC:B2:DE:C8:2A:71:A9:FA:B2:C0:55:2F:A9:41:0F:69:DF:3D:E7:39:D1:B6:DC:16:80:06:4D:B3:BF:98"]
+      }
+    }]
